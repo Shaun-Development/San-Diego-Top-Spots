@@ -1,0 +1,46 @@
+$primary-color: #2c3e50;
+$secondary-color: #2992d8;
+$bg-color: #f4f7f6;
+$text-color: #333;
+$border-color: #e0e0e0;
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: $bg-color;
+    color: $text-color;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+
+
+  tbody {
+    tr {
+        border-bottom: 1px solid $border-color;
+        transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: rgba($secondary-color, 0.05);
+      }
+    }
+
+    td {
+        padding: 16px;
+        vertical-align: middle;
+    }
+  }
+}
